@@ -219,6 +219,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 #### Image Generator
 
+- [GPT Image 2](https://gptimage2.asia/)  
+   Generate and edit high-quality AI images for marketing, ecommerce, social media, and branded content.
+
 - [Midjourney](https://www.midjourney.com/)  
    Midjourney is an independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
 
